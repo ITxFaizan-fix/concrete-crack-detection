@@ -1,1 +1,1 @@
-{"model": "Random Forest (simple features)", "threshold": 0.16, "accuracy": 0.7130211674150096, "precision": 0.3318914667715297, "recall": 0.6107091172214182, "f1": 0.43006369426751595, "majority_class_accuracy": 0.8227068633739576}
+{"model": "Random Forest (simple features)", "threshold": 0.15798228312398352, "accuracy": 0.7135343168697883, "precision": 0.3342423061940008, "recall": 0.6208393632416788, "f1": 0.43454038997214484, "majority_class_accuracy": 0.8227068633739576}
